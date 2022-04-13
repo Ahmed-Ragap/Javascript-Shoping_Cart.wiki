@@ -9,7 +9,7 @@
 
 ***
 
-### this website is about a Shopping Cart websites with Javascript
+### this website is about a Shopping Cart website with Javascript
 
 
 
@@ -18,7 +18,7 @@
 # 1. html5
 # 2. css3
 # 3. Sass
-# 4. Pootstarp
+# 4. Bootstrap
 # 5. Javascript
 # 6. local storage 
 # 7. Some Animation 
